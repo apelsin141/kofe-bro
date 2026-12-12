@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ==================== БАЗОВЫЕ SEO-ТЕГИ ДЛЯ ЯНДЕКС И GOOGLE ==================== -->
+    <title>Кофе БРО - кофейня в пос. Парковый (Тихорецкий район), ул. Лесная, 9А | Кофе, выпечка, десерты</title>
+    <meta name="description" content="Кофейня «Кофе БРО» в посёлке Парковый (Тихорецкий район, ул. Лесная, 9А). Свежий зерновой кофе с собой и в зале - капучино, холодный кофе, раф, свежая выпечка и десерты. Телефон +7 (961) 511-56-55.">
+    <meta name="keywords" content="Кофе БРО, кофейня Парковый, кофе Тихорецкий район, кофе с собой Парковый, Лесная 9А кофейня, выпечка и десерты Парковый">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="RU-KDA">
+    <meta name="geo.placename" content="посёлок Парковый, Тихорецкий район, Краснодарский край">
+
+    <!-- ==================== OPENGRAPH ТЕГИ ДЛЯ СОЦСЕТЕЙ И МЕССЕНДЖЕРОВ ==================== -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Кофе БРО">
+    <meta property="og:title" content="Кофе БРО - кофейня в пос. Парковый, ул. Лесная, 9А">
+    <meta property="og:description" content="Свежий кофе, авторские напитки и домашняя выпечка каждый день. Рейтинг 4.7 на Яндекс Картах. Телефон +7 (961) 511-56-55.">
+
+    <!-- ==================== JSON-LD МИКРОРАЗМЕТКА SCHEMA.ORG ==================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "Кофе БРО",
+      "alternateName": "КОФЕ Бро",
+      "description": "Уютная кофейня с эстетичным интерьером в посёлке Парковый. Зерновой кофе, холодные напитки, свежая выпечка и десерты.",
+      "telephone": "+7-961-511-56-55",
+      "priceRange": "₽",
+      "servesCuisine": ["Кофе", "Выпечка", "Десерты", "Напитки"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RU",
+        "addressRegion": "Краснодарский край",
+        "addressLocality": "посёлок Парковый",
+        "streetAddress": "ул. Лесная, 9А"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "ratingCount": "19",
+        "bestRating": "5"
+      },
+      "sameAs": [
+        "https://vk.ru/coffebro2025"
+      ]
+    }
+    </script>
+
+    <!-- ==================== ШРИФТЫ GOOGLE FONTS ==================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700&family=Marck+Script&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- ==================== TAILWIND CSS И КОНФИГ ФИРМЕННОЙ ПАЛИТРЫ ==================== -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bro: {
+                            bg: '#161311',          // Глубокий тёмно-шоколадный фон
+                            surface: '#1E1B18',     // Фирменный тёмно-коричневый/графитовый слой
+                            surfaceLight: '#29231F',// Подсветка карточек при наведении
+                            cream: '#E8DCCB',       // Фирменный тёплый беж
+                            creamLight: '#F5EDE3',  // Светлый кремовый оттенок
+                            muted: '#9E9082',       // Приглушённый тёплый серый
+                            gold: '#C9A66B',        // Фирменный золотистый акцент
+                            goldLight: '#E2C084'    // Светлое золото для бликов и кнопок
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                        script: ['Caveat', 'Marck Script', 'cursive']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- ==================== БИБЛИОТЕКА ГЕНЕРАЦИИ QR-КОДА ==================== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <style>
+        /* Декоративный фон с лёгкой текстурой */
+        .bg-coffee-dots {
+            background-image: radial-gradient(rgba(201, 166, 107, 0.09) 1.2px, transparent 1.2px);
+            background-size: 26px 26px;
+        }
+        /* Плавное появление карточек меню */
+        @keyframes cardPop {
+            from {
+                opacity: 0;
+                transform: translateY(10px) scale(0.98);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .animate-card {
+            animation: cardPop 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-bro-bg text-bro-creamLight font-sans antialiased selection:bg-bro-gold selection:text-bro-bg">
+
+    <!-- ==================== 1. ШАПКА САЙТА (STICKY HEADER) ==================== -->
+    <header class="sticky top-0 z-40 bg-bro-bg/95 backdrop-blur-md border-b border-bro-gold/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Фирменный логотип с вывески -->
+                <a href="#" class="flex items-baseline gap-1.5 group focus:outline-none">
+                    <span class="font-display font-black text-2xl sm:text-3xl tracking-wider text-white group-hover:text-bro-cream transition-colors">КОФЕ</span>
+                    <span class="font-script font-bold text-3xl sm:text-4xl text-bro-gold group-hover:text-bro-goldLight -rotate-3 transform inline-block transition-colors">Бро</span>
+                </a>
+
+                <!-- Навигация и кнопки справа (Десктоп) -->
+                <div class="hidden md:flex items-center gap-7 ml-auto">
+                    <nav class="flex items-center gap-6 text-sm font-medium text-bro-cream">
+                        <a href="#menu" class="hover:text-bro-goldLight transition-colors">Меню</a>
+                        <a href="#contacts" class="hover:text-bro-goldLight transition-colors">Контакты</a>
+                    </nav>
+
+                    <div class="flex items-center gap-3">
+                        <button onclick="openQrModal()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-bro-surface hover:bg-bro-surfaceLight border border-bro-gold/30 text-bro-goldLight text-xs font-semibold transition-all cursor-pointer">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                                <path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"></path>
+                            </svg>
+                            <span>QR-код для стойки</span>
+                        </button>
+                        <a href="tel:+79615115655" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-bro-gold to-bro-goldLight hover:opacity-95 text-bro-bg font-bold text-sm transition-all shadow-lg shadow-bro-gold/15">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>+7 (961) 511-56-55</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Мобильные кнопки в шапке -->
+                <div class="flex items-center gap-2 md:hidden">
+                    <button onclick="openQrModal()" class="p-2.5 rounded-xl bg-bro-surface border border-bro-gold/30 text-bro-goldLight" title="QR-код для стойки" aria-label="QR-код для стойки">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                            <path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"></path>
+                        </svg>
+                    </button>
+                    <button id="mobile-menu-toggle" class="p-2.5 rounded-xl bg-bro-surface border border-bro-gold/20 text-bro-creamLight" aria-label="Меню">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Мобильное выпадающее меню -->
+        <div id="mobile-nav" class="hidden md:hidden bg-bro-surface border-b border-bro-gold/20 px-4 pt-2 pb-6 space-y-2">
+            <a href="#menu" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-bro-creamLight hover:bg-bro-bg hover:text-bro-goldLight">Меню</a>
+            <a href="#contacts" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-bro-creamLight hover:bg-bro-bg hover:text-bro-goldLight">Контакты</a>
+            <div class="pt-2">
+                <a href="tel:+79615115655" class="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-gradient-to-r from-bro-gold to-bro-goldLight text-bro-bg font-bold text-base">
+                    <span>Позвонить +7 (961) 511-56-55</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. ГЛАВНЫЙ ЭКРАН (HERO) ==================== -->
+    <section class="relative overflow-hidden bg-coffee-dots pt-14 pb-20 lg:pt-20 lg:pb-24">
+        <div class="absolute -top-32 right-0 w-[440px] h-[440px] bg-bro-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-[360px] h-[360px] bg-bro-cream/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-6">
+            <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-full bg-bro-surface border border-bro-gold/30 text-xs sm:text-sm text-bro-cream shadow-md">
+                <span class="inline-flex items-center gap-1.5 text-bro-goldLight font-bold">
+                    <svg class="w-4 h-4 fill-bro-goldLight" viewBox="0 0 24 24">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                    </svg>
+                    4.7 на Яндекс Картах (19 оценок)
+                </span>
+            </div>
+
+            <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-[56px] leading-[1.12] tracking-tight text-white">
+                <span class="text-white">КОФЕ</span> <span class="font-script font-bold text-4xl sm:text-6xl lg:text-[68px] text-bro-goldLight font-normal">Бро</span> - твой уютный перерыв в Парковом
+            </h1>
+
+            <p class="text-base sm:text-lg text-bro-cream/90 max-w-2xl mx-auto leading-relaxed">
+                Свежий зерновой кофе, освежающие напитки и домашняя выпечка каждый день по адресу <strong class="text-bro-goldLight font-semibold">пос. Парковый, ул. Лесная, 9А</strong>. Заходи согреться в зале или забирай стаканчик с собой.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
+                <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-bro-gold to-bro-goldLight hover:opacity-95 text-bro-bg font-extrabold text-base transition-all shadow-xl shadow-bro-gold/20">
+                    <span>Посмотреть меню</span>
+                </a>
+                <a href="https://yandex.ru/maps/?text=посёлок%20Парковый,%20Тихорецкий%20район,%20Лесная%20улица,%209А" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-bro-surface hover:bg-bro-surfaceLight border border-bro-gold/35 text-bro-creamLight font-bold text-base transition-all">
+                    <svg class="w-5 h-5 text-bro-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Построить маршрут</span>
+                </a>
+                <a href="#contacts" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-bro-surface hover:bg-bro-surfaceLight border border-bro-gold/25 text-bro-goldLight font-bold text-base transition-all">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <span>Информация</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. МЕНЮ (БЕЗ ЛИШНИХ КНОПОК ФИЛЬТРОВ) ==================== -->
+    <section id="menu" class="py-20 bg-bro-cream text-bro-bg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="font-script text-3xl text-bro-gold font-bold">Выбирай свой вкус</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-bro-bg mt-1">Меню кофейни</h2>
+                <p class="text-sm sm:text-base text-bro-bg/75 mt-3">
+                    Актуальные позиции, объёмы и цены в кофейне «Кофе БРО».
+                </p>
+            </div>
+
+            <!-- Сетка карточек меню (наполняется из массива menuData внизу файла) -->
+            <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. КАК НАС НАЙТИ И КОНТАКТЫ ==================== -->
+    <section id="contacts" class="py-20 bg-bro-bg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+                
+                <!-- Левая колонка: контакты и кнопки -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+                    <div>
+                        <span class="font-script text-3xl text-bro-goldLight font-bold">Заглядывай в гости</span>
+                        <h2 class="font-display font-black text-3xl sm:text-4xl text-white mt-1">Как нас найти</h2>
+                        <p class="text-sm text-bro-cream/80 mt-3 leading-relaxed">
+                            Мы находимся в посёлке Парковый. Заходите за стаканчиком ароматного кофе и свежей выпечкой!
+                        </p>
+                    </div>
+
+                    <div class="space-y-5">
+                        <!-- Адрес -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-bro-surface border border-bro-gold/30 flex items-center justify-center text-bro-goldLight shrink-0">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-bro-muted">Адрес кофейни</p>
+                                <p class="text-base font-bold text-white mt-0.5">пос. Парковый (Тихорецкий р-н), ул. Лесная, 9А</p>
+                                <p class="text-xs text-bro-cream/70 mt-0.5">Краснодарский край</p>
+                            </div>
+                        </div>
+
+                        <!-- Телефон -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-bro-surface border border-bro-gold/30 flex items-center justify-center text-bro-goldLight shrink-0">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-bro-muted">Телефон</p>
+                                <a href="tel:+79615115655" class="text-lg font-extrabold text-bro-goldLight hover:underline mt-0.5 inline-block">
+                                    +7 (961) 511-56-55
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Группа ВК -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-bro-surface border border-bro-gold/30 flex items-center justify-center text-bro-goldLight shrink-0">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-bro-muted">Группа ВКонтакте</p>
+                                <a href="https://vk.ru/coffebro2025" target="_blank" rel="noopener noreferrer" class="text-base font-bold text-white hover:text-bro-goldLight transition-colors mt-0.5 inline-flex items-center gap-1.5">
+                                    <span>vk.ru/coffebro2025</span>
+                                    <svg class="w-4 h-4 text-bro-goldLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Кнопки маршрута и копирования -->
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <a href="https://yandex.ru/maps/?text=посёлок%20Парковый,%20Тихорецкий%20район,%20Лесная%20улица,%209А" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-bro-gold to-bro-goldLight hover:opacity-95 text-bro-bg font-extrabold text-sm transition-all">
+                            <span>Маршрут в Яндекс Картах</span>
+                        </a>
+                        <button onclick="copyPhoneNumber()" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-bro-surface hover:bg-bro-surfaceLight border border-bro-gold/30 text-bro-creamLight font-semibold text-sm transition-all cursor-pointer">
+                            <span id="copy-phone-label">Скопировать номер</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Правая колонка: интерактивный виджет Яндекс Карт -->
+                <div class="lg:col-span-7">
+                    <div class="h-full min-h-[360px] rounded-3xl overflow-hidden border border-bro-gold/30 bg-bro-surface shadow-2xl flex flex-col">
+                        <div class="px-5 py-3 bg-bro-surface border-b border-bro-gold/20 flex items-center justify-between text-xs text-bro-cream">
+                            <span class="font-semibold">Яндекс Карты • пос. Парковый, ул. Лесная, 9А</span>
+                            <span class="text-bro-goldLight font-bold">★ 4.7</span>
+                        </div>
+                        <div class="relative flex-1 w-full min-h-[320px]">
+                            <iframe
+                                src="https://yandex.ru/map-widget/v1/?text=%D0%BF%D0%BE%D1%81%D1%91%D0%BB%D0%BE%D0%BA%20%D0%9F%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9%2C%20%D0%A2%D0%B8%D1%85%D0%BE%D1%80%D0%B5%D1%86%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%B5%D1%81%D0%BD%D0%B0%D1%8F%2C%209%D0%90&z=16"
+                                class="w-full h-full min-h-[320px] border-0"
+                                allowfullscreen="true"
+                                loading="lazy"
+                                title="Карта проезда в кофейню Кофе БРО">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. ПОДВАЛ (FOOTER) ==================== -->
+    <footer class="bg-bro-surface border-t border-bro-gold/20 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left">
+                    <div class="inline-flex items-baseline gap-1.5">
+                        <span class="font-display font-black text-xl text-white">КОФЕ</span>
+                        <span class="font-script font-bold text-2xl text-bro-goldLight">Бро</span>
+                    </div>
+                    <p class="text-xs text-bro-muted mt-1">
+                        пос. Парковый (Тихорецкий район), ул. Лесная, 9А
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm text-bro-cream">
+                    <a href="tel:+79615115655" class="hover:text-bro-goldLight font-semibold transition-colors">+7 (961) 511-56-55</a>
+                    <a href="https://vk.ru/coffebro2025" target="_blank" rel="noopener noreferrer" class="hover:text-bro-goldLight font-semibold transition-colors">vk.ru/coffebro2025</a>
+                    <button onclick="openQrModal()" class="text-bro-goldLight hover:underline font-semibold cursor-pointer">QR-код меню</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== МОДАЛЬНОЕ ОКНО: QR-КОД ДЛЯ СТОЙКИ И СТАКАНЧИКОВ ==================== -->
+    <div id="qr-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="bg-bro-surface border border-bro-gold/35 rounded-3xl max-w-sm w-full p-6 sm:p-7 text-center relative shadow-2xl">
+            <button onclick="closeQrModal()" class="absolute top-4 right-4 p-2 rounded-xl text-bro-muted hover:text-white hover:bg-bro-bg transition-colors cursor-pointer" aria-label="Закрыть">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <div class="inline-flex items-baseline gap-1">
+                <span class="font-display font-black text-xl text-white">КОФЕ</span>
+                <span class="font-script font-bold text-2xl text-bro-goldLight">Бро</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mt-1">QR-код для стойки и стаканчиков</h3>
+            <p class="text-xs text-bro-cream/80 mt-1.5 mb-5">
+                Гости наводят камеру телефона на кассе или стаканчике и сразу открывают меню с ценами и маршрутом.
+            </p>
+
+            <div class="bg-white p-4 rounded-2xl inline-block mx-auto shadow-inner">
+                <div id="qr-code-box"></div>
+            </div>
+
+            <p class="text-xs text-bro-muted mt-4">
+                пос. Парковый, ул. Лесная, 9А
+            </p>
+
+            <div class="mt-5 flex flex-col gap-2.5">
+                <button onclick="downloadQrCode()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-bro-gold to-bro-goldLight text-bro-bg font-extrabold text-sm hover:opacity-95 transition-opacity cursor-pointer">
+                    Скачать картинку QR-кода (PNG)
+                </button>
+                <button onclick="closeQrModal()" class="w-full py-2.5 rounded-xl bg-bro-bg text-bro-cream text-xs font-semibold hover:text-white transition-colors cursor-pointer">
+                    Закрыть
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== СКРИПТЫ ЛОГИКИ И ШАБЛОННОГО МЕНЮ ==================== -->
+    <script>
+        /*
+         * ЗДЕСЬ РЕДАКТИРУЕТСЯ МЕНЮ:
+         * • image: путь к фото напитка или десерта (например, 'img/item1.jpg'). Пока файла нет, показывается рамка-заглушка.
+         * • name: название позиции (пока стоит 'Кофе')
+         * • description: описание позиции (пока стоит 'Описание')
+         * • price: цена (пока стоит 'цена ₽')
+         */
+        const menuData = [
+            {
+                id: 1,
+                image: 'img/item1.jpg',
+                name: 'Кофе',
+                volume: '300 мл',
+                price: 'цена ₽',
+                description: 'Описание'
+            },
+            {
+                id: 2,
+                image: 'img/item2.jpg',
+                name: 'Кофе',
+                volume: '300 мл',
+                price: 'цена ₽',
+                description: 'Описание'
+            },
+            {
+                id: 3,
+                image: 'img/item3.jpg',
+                name: 'Кофе',
+                volume: '200 мл',
+                price: 'цена ₽',
+                description: 'Описание'
+            },
+            {
+                id: 4,
+                image: 'img/item4.jpg',
+                name: 'Кофе',
+                volume: '300 мл',
+                price: 'цена ₽',
+                description: 'Описание'
+            },
+            {
+                id: 5,
+                image: 'img/item5.jpg',
+                name: 'Кофе',
+                volume: '300 мл',
+                price: 'цена ₽',
+                description: 'Описание'
+            },
+            {
+                id: 6,
+                image: 'img/item6.jpg',
+                name: 'Кофе',
+                volume: '120 г',
+                price: 'цена ₽',
+                description: 'Описание'
+            }
+        ];
+
+        const menuGrid = document.getElementById('menu-grid');
+
+        // Отрисовка карточек меню
+        function renderMenu() {
+            menuGrid.innerHTML = '';
+
+            menuData.forEach((item) => {
+                const card = document.createElement('article');
+                card.className = 'animate-card rounded-3xl bg-white border border-bro-bg/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all overflow-hidden flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <!-- Слот под фото позиции меню -->
+                        <div class="relative aspect-[4/3] w-full bg-bro-creamLight border-b border-bro-bg/10 overflow-hidden">
+                            <img
+                                src="${item.image}"
+                                alt="${item.name}"
+                                class="w-full h-full object-cover"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
+                            >
+                            <!-- Заглушка, которая видна, пока картинка ${item.image} не добавлена -->
+                            <div class="hidden flex-col items-center justify-center text-center p-4 w-full h-full bg-bro-bg/5">
+                                <svg class="w-8 h-8 text-bro-bg/35 mb-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                                <span class="text-xs font-semibold text-bro-bg/50">Фото (${item.image})</span>
+                            </div>
+
+                            <!-- Бейдж объёма / веса поверх фото -->
+                            <span class="absolute top-3 right-3 text-xs font-bold text-bro-creamLight bg-bro-bg/85 backdrop-blur-sm px-3 py-1 rounded-xl">
+                                ${item.volume}
+                            </span>
+                        </div>
+
+                        <!-- Название, описание и цена чёрным текстом -->
+                        <div class="p-6">
+                            <h3 class="font-display font-extrabold text-xl text-bro-bg">${item.name}</h3>
+                            <p class="text-sm text-bro-bg/70 mt-1.5 leading-relaxed">${item.description}</p>
+                            <p class="font-display font-extrabold text-lg text-black mt-3">${item.price}</p>
+                        </div>
+                    </div>
+                `;
+                menuGrid.appendChild(card);
+            });
+        }
+
+        renderMenu();
+
+        // Мобильное меню
+        const mobileToggle = document.getElementById('mobile-menu-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileToggle.addEventListener('click', () => {
+            mobileNav.classList.toggle('hidden');
+        });
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNav.classList.add('hidden');
+            });
+        });
+
+        // Безопасное копирование в буфер обмена без alert()
+        function copyToClipboardSafe(text, callback) {
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            temp.style.position = 'fixed';
+            temp.style.opacity = '0';
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                if (callback) callback();
+            } catch (err) {
+                console.error('Ошибка копирования:', err);
+            }
+            document.body.removeChild(temp);
+        }
+
+        function copyPhoneNumber() {
+            copyToClipboardSafe('+7 (961) 511-56-55', () => {
+                const label = document.getElementById('copy-phone-label');
+                const prev = label.textContent;
+                label.textContent = 'Номер скопирован!';
+                setTimeout(() => { label.textContent = prev; }, 2200);
+            });
+        }
+
+        // Модалка QR-кода
+        const qrModal = document.getElementById('qr-modal');
+        let qrInstanceCreated = false;
+
+        function openQrModal() {
+            qrModal.classList.remove('hidden');
+            qrModal.classList.add('flex');
+
+            if (!qrInstanceCreated) {
+                const box = document.getElementById('qr-code-box');
+                box.innerHTML = '';
+                const currentUrl = window.location.href.startsWith('http')
+                    ? window.location.href
+                    : 'https://vk.ru/coffebro2025';
+
+                new QRCode(box, {
+                    text: currentUrl,
+                    width: 180,
+                    height: 180,
+                    colorDark: '#161311',
+                    colorLight: '#FFFFFF',
+                    correctLevel: QRCode.CorrectLevel.H
+                });
+                qrInstanceCreated = true;
+            }
+        }
+
+        function closeQrModal() {
+            qrModal.classList.add('hidden');
+            qrModal.classList.remove('flex');
+        }
+
+        qrModal.addEventListener('click', (e) => {
+            if (e.target === qrModal) closeQrModal();
+        });
+
+        function downloadQrCode() {
+            const box = document.getElementById('qr-code-box');
+            const canvas = box.querySelector('canvas');
+            const img = box.querySelector('img');
+            let dataUrl = '';
+
+            if (canvas) {
+                dataUrl = canvas.toDataURL('image/png');
+            } else if (img && img.src) {
+                dataUrl = img.src;
+            }
+
+            if (dataUrl) {
+                const link = document.createElement('a');
+                link.href = dataUrl;
+                link.download = 'kofe-bro-qr-menu.png';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            }
+        }
+    </script>
+</body>
+</html>
